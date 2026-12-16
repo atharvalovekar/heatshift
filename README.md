@@ -1,5 +1,9 @@
 # HeatShift
 
+[![CI](https://github.com/atharvalovekar/heatshift/actions/workflows/ci.yml/badge.svg)](https://github.com/atharvalovekar/heatshift/actions/workflows/ci.yml)
+
+Python 3.12 · OR-Tools CP-SAT · matplotlib
+
 Heat-aware shift planning for quick-commerce and food-delivery riders.
 
 India's 10-minute delivery promise runs on riders who work through
