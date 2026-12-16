@@ -1,0 +1,79 @@
+{
+  "assumptions": {
+    "synthetic_day": true,
+    "riders_available": 70,
+    "peak_temp_c": 42.0,
+    "wage_per_hour_inr": 90,
+    "orders_per_rider_hour": 2.5,
+    "max_danger_run_h": 2,
+    "max_danger_hours_per_day": 3
+  },
+  "heat_blind": {
+    "solver": "OPTIMAL",
+    "planned_on_time_pct": 98.8,
+    "solver_gap_pct": 0.0,
+    "riders_used": 70,
+    "paid_rider_hours": 370,
+    "wage_cost_inr": 33300,
+    "orders": 897,
+    "served_on_time_pct": 85.1,
+    "late_or_lost_orders": 133,
+    "danger_hours_worked_total": 165,
+    "danger_hours_per_rider_max": 6,
+    "longest_unbroken_danger_run_h": 6,
+    "cost_per_order_inr": 43.6
+  },
+  "heat_aware": {
+    "solver": "FEASIBLE",
+    "planned_on_time_pct": 87.6,
+    "solver_gap_pct": 8.3,
+    "riders_used": 70,
+    "paid_rider_hours": 452,
+    "wage_cost_inr": 40680,
+    "orders": 897,
+    "served_on_time_pct": 87.5,
+    "late_or_lost_orders": 112,
+    "danger_hours_worked_total": 163,
+    "danger_hours_per_rider_max": 3,
+    "longest_unbroken_danger_run_h": 2,
+    "cost_per_order_inr": 51.8
+  },
+  "pool_sweep": [
+    {
+      "riders": 50,
+      "blind_on_time_pct": 74.7,
+      "aware_on_time_pct": 74.5,
+      "blind_max_danger_run_h": 7,
+      "aware_max_danger_run_h": 2,
+      "blind_cost_per_order": 43.2,
+      "aware_cost_per_order": 48.8
+    },
+    {
+      "riders": 70,
+      "blind_on_time_pct": 85.3,
+      "aware_on_time_pct": 85.3,
+      "blind_max_danger_run_h": 6,
+      "aware_max_danger_run_h": 2,
+      "blind_cost_per_order": 43.5,
+      "aware_cost_per_order": 50.4
+    },
+    {
+      "riders": 90,
+      "blind_on_time_pct": 86.3,
+      "aware_on_time_pct": 93.5,
+      "blind_max_danger_run_h": 6,
+      "aware_max_danger_run_h": 2,
+      "blind_cost_per_order": 43.5,
+      "aware_cost_per_order": 51.8
+    },
+    {
+      "riders": 110,
+      "blind_on_time_pct": 87.1,
+      "aware_on_time_pct": 95.8,
+      "blind_max_danger_run_h": 6,
+      "aware_max_danger_run_h": 2,
+      "blind_cost_per_order": 43.9,
+      "aware_cost_per_order": 51.2
+    }
+  ]
+}
