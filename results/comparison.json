@@ -16,64 +16,64 @@
     "paid_rider_hours": 370,
     "wage_cost_inr": 33300,
     "orders": 897,
-    "served_on_time_pct": 85.1,
-    "late_or_lost_orders": 133,
-    "danger_hours_worked_total": 165,
+    "served_on_time_pct": 85.5,
+    "late_or_lost_orders": 130,
+    "danger_hours_worked_total": 167,
     "danger_hours_per_rider_max": 6,
     "longest_unbroken_danger_run_h": 6,
-    "cost_per_order_inr": 43.6
+    "cost_per_order_inr": 43.4
   },
   "heat_aware": {
-    "solver": "FEASIBLE",
-    "planned_on_time_pct": 87.6,
-    "solver_gap_pct": 8.3,
+    "solver": "OPTIMAL",
+    "planned_on_time_pct": 88.9,
+    "solver_gap_pct": 0.0,
     "riders_used": 70,
-    "paid_rider_hours": 452,
-    "wage_cost_inr": 40680,
+    "paid_rider_hours": 463,
+    "wage_cost_inr": 41670,
     "orders": 897,
-    "served_on_time_pct": 87.5,
-    "late_or_lost_orders": 112,
-    "danger_hours_worked_total": 163,
+    "served_on_time_pct": 88.8,
+    "late_or_lost_orders": 100,
+    "danger_hours_worked_total": 167,
     "danger_hours_per_rider_max": 3,
     "longest_unbroken_danger_run_h": 2,
-    "cost_per_order_inr": 51.8
+    "cost_per_order_inr": 52.3
   },
   "pool_sweep": [
     {
       "riders": 50,
-      "blind_on_time_pct": 74.7,
-      "aware_on_time_pct": 74.5,
+      "blind_on_time_pct": 74.3,
+      "aware_on_time_pct": 75.2,
       "blind_max_danger_run_h": 7,
       "aware_max_danger_run_h": 2,
-      "blind_cost_per_order": 43.2,
-      "aware_cost_per_order": 48.8
+      "blind_cost_per_order": 43.5,
+      "aware_cost_per_order": 49.1
     },
     {
       "riders": 70,
-      "blind_on_time_pct": 85.3,
-      "aware_on_time_pct": 85.3,
+      "blind_on_time_pct": 85.5,
+      "aware_on_time_pct": 88.8,
       "blind_max_danger_run_h": 6,
       "aware_max_danger_run_h": 2,
-      "blind_cost_per_order": 43.5,
-      "aware_cost_per_order": 50.4
+      "blind_cost_per_order": 43.4,
+      "aware_cost_per_order": 52.3
     },
     {
       "riders": 90,
-      "blind_on_time_pct": 86.3,
-      "aware_on_time_pct": 93.5,
+      "blind_on_time_pct": 86.2,
+      "aware_on_time_pct": 97.1,
       "blind_max_danger_run_h": 6,
       "aware_max_danger_run_h": 2,
-      "blind_cost_per_order": 43.5,
-      "aware_cost_per_order": 51.8
+      "blind_cost_per_order": 43.4,
+      "aware_cost_per_order": 53.1
     },
     {
       "riders": 110,
-      "blind_on_time_pct": 87.1,
-      "aware_on_time_pct": 95.8,
+      "blind_on_time_pct": 86.2,
+      "aware_on_time_pct": 98.9,
       "blind_max_danger_run_h": 6,
       "aware_max_danger_run_h": 2,
-      "blind_cost_per_order": 43.9,
-      "aware_cost_per_order": 51.2
+      "blind_cost_per_order": 43.4,
+      "aware_cost_per_order": 50.3
     }
   ]
 }

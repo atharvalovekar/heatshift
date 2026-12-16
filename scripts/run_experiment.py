@@ -28,7 +28,7 @@ BLUE, ORANGE, TXT2, GRID = "#257de0", "#f47230", "#666666", "#e6e6e6"
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--riders", type=int, default=70); ap.add_argument("--peak", type=float, default=42.0)
-    ap.add_argument("--seed", type=int, default=1); ap.add_argument("--time", type=float, default=30.0)
+    ap.add_argument("--seed", type=int, default=1); ap.add_argument("--time", type=float, default=60.0)
     ap.add_argument("--sweep", default="50,70,90,110", help="rider pool sizes to compare")
     a = ap.parse_args()
     day = synthetic_day(seed=a.seed, peak_temp=a.peak)
